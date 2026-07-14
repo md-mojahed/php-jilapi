@@ -1,0 +1,24 @@
+{
+    "name": "mojahed/jilapi",
+    "description": "PHP wrapper for the jilapi binary encryption for strings and files.",
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+    "keywords": ["encryption", "security", "jilapi"],
+    "authors": [
+        {
+            "name": "Md Mojahedul Islam",
+            "email": "dev.mojahedul@gmail.com",
+            "homepage": "https://md-mojahed.github.io"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mojahed\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
